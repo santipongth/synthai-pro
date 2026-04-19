@@ -1,0 +1,209 @@
+# ============================================
+# SynthAI Pro - Frontend .gitignore
+# Next.js / Node.js
+# ============================================
+
+# ============================================
+# Dependencies
+# ============================================
+/node_modules
+/.pnp
+.pnp.js
+.pnp.cjs
+.yarn/install-state.gz
+
+# ============================================
+# Next.js Build Output
+# ============================================
+/.next/
+/out/
+
+# ============================================
+# Production Build
+# ============================================
+/build
+/dist
+
+# ============================================
+# Environment Variables
+# ============================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+
+# ============================================
+# Testing
+# ============================================
+/coverage
+.nyc_output
+
+# ============================================
+# Debug Logs
+# ============================================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+lerna-debug.log*
+
+# ============================================
+# Runtime Data
+# ============================================
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# ============================================
+# ESLint Cache
+# ============================================
+.eslintcache
+
+# ============================================
+# TypeScript
+# ============================================
+*.tsbuildinfo
+next-env.d.ts
+
+# ============================================
+# Vercel
+# ============================================
+.vercel
+
+# ============================================
+# Turborepo
+# ============================================
+.turbo
+
+# ============================================
+# Storybook
+# ============================================
+storybook-static
+
+# ============================================
+# IDE & Editors
+# ============================================
+# VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Sublime
+*.sublime-project
+*.sublime-workspace
+
+# ============================================
+# OS Generated Files
+# ============================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.nfs*
+
+# ============================================
+# Temporary Files
+# ============================================
+tmp/
+temp/
+*.tmp
+*.temp
+.cache/
+
+# ============================================
+# Misc
+# ============================================
+*.log
+*.bak
+*.backup
+*.old
+*.orig
+
+# ============================================
+# Local Netlify folder
+# ============================================
+.netlify
+
+# ============================================
+# Sentry
+# ============================================
+.sentryclirc
+
+# ============================================
+# PWA
+# ============================================
+**/public/sw.js
+**/public/workbox-*.js
+**/public/worker-*.js
+**/public/sw.js.map
+**/public/workbox-*.js.map
+**/public/worker-*.js.map
+
+# ============================================
+# Cypress
+# ============================================
+cypress/videos/
+cypress/screenshots/
+
+# ============================================
+# Playwright
+# ============================================
+test-results/
+playwright-report/
+playwright/.cache/
+
+# ============================================
+# Package Manager
+# ============================================
+# npm
+package-lock.json
+
+# yarn
+yarn.lock
+.yarn-integrity
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# pnpm
+pnpm-lock.yaml
+
+# ============================================
+# Optional: Keep lock files for CI/CD
+# ============================================
+# Uncomment if you want to track lock files
+# !package-lock.json
+# !yarn.lock
+# !pnpm-lock.yaml

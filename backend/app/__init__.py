@@ -1,0 +1,1 @@
+# SynthAI Pro Backend Application

@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where:*)",
+      "Bash(docker run:*)",
+      "Bash(docker info:*)",
+      "Bash(docker-compose exec *)",
+      "Bash(docker-compose restart *)",
+      "Bash(curl -s -o /dev/null -w \"openapi=%{http_code} \" http://localhost/api/openapi.json)",
+      "Bash(curl -s http://localhost/api/openapi.json)",
+      "Bash(python -c \"import json,sys; d=json.load\\(sys.stdin\\); paths=[p for p in d['paths'] if 'knowledge' in p or 'generate' in p]; print\\(\\); [print\\(' ', p\\) for p in sorted\\(paths\\)]\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost/api/v1/openapi.json)",
+      "Bash(curl -s http://localhost/api/v1/openapi.json)",
+      "Bash(python -c \"import json,sys; d=json.load\\(sys.stdin\\); paths=[p for p in d['paths'] if 'knowledge' in p or 'generate' in p]; [print\\(' ', p\\) for p in sorted\\(paths\\)]\")",
+      "Bash(curl -s http://localhost/api/docs)",
+      "Bash(curl -s -o /dev/null -w \"%{url} %{http_code}\\\\n\" http://localhost/api/docs http://localhost/openapi.json http://localhost/api/openapi.json http://localhost/api/v1/docs)",
+      "Bash(curl -s http://localhost/openapi.json)",
+      "Bash(python -c ' *)"
+    ],
+    "defaultMode": "bypassPermissions"
+  }
+}

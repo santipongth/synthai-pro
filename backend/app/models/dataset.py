@@ -130,6 +130,15 @@ class Dataset(Base):
         doc="JSON configuration for generation parameters",
     )
 
+    # Per-dataset judge rubric override (T3 #15). When null, falls back to
+    # workspace-level judge_config or built-in 5-dimension defaults.
+    judge_config: Mapped[Optional[dict]] = mapped_column(
+        JSON,
+        nullable=True,
+        default=None,
+        doc="Custom judge dimensions, weights, and thresholds for this dataset",
+    )
+
     # Statistics
     records_generated: Mapped[int] = mapped_column(
         Integer,

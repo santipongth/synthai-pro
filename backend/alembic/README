@@ -1,0 +1,84 @@
+# SynthAI Pro - Database Migrations
+
+This directory contains Alembic database migration scripts for SynthAI Pro.
+
+## Quick Start
+
+### Create a new migration
+
+```bash
+# Auto-generate from model changes
+alembic revision --autogenerate -m "description of changes"
+
+# Create empty migration
+alembic revision -m "description of changes"
+```
+
+### Run migrations
+
+```bash
+# Upgrade to latest version
+alembic upgrade head
+
+# Upgrade to specific version
+alembic upgrade <revision>
+
+# Upgrade +1 version
+alembic upgrade +1
+
+# Downgrade to previous version
+alembic downgrade -1
+
+# Downgrade to specific version
+alembic downgrade <revision>
+```
+
+### View migration history
+
+```bash
+# Current revision
+alembic current
+
+# Migration history
+alembic history --verbose
+```
+
+## Async Support
+
+This Alembic configuration uses SQLAlchemy 2.0 async engine.
+The `env.py` is configured to handle async database operations.
+
+## Best Practices
+
+1. **Always review auto-generated migrations** before applying them
+2. **Test migrations** on a copy of production data
+3. **Keep migrations small** and focused on a single change
+4. **Never modify existing migrations** that have been applied
+5. **Include both upgrade and downgrade** functions
+
+## Environment Variables
+
+The migration system uses the same database URL configuration as the application:
+
+- `DATABASE_URL` - Full database connection string
+- Or individual: `DB_USER`, `DB_PASSWORD`, `DB_HOST`, `DB_PORT`, `DB_NAME`
+
+## Troubleshooting
+
+### Migration fails with "table already exists"
+
+This usually happens when the database schema was created outside of Alembic.
+To fix:
+
+```bash
+# Stamp the database with current version
+alembic stamp head
+```
+
+### Reset migrations
+
+```bash
+# WARNING: This will delete all data!
+alembic downgrade base
+alembic upgrade head
+```
